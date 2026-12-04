@@ -91,5 +91,8 @@
   },
   "1.0.30": {
     "en": "Added ws package"
+  },
+  "1.0.31": {
+    "en": "Update dependencies"
   }
 }
